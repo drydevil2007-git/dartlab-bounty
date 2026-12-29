@@ -1,0 +1,750 @@
+{
+ "meta": {
+  "engine_commit": "9bab6d8b9c9c9438a350b01e2e650684dedfdf34",
+  "engine_tag": "v0.1.0-preview",
+  "python": "3.11.2",
+  "platform": "Linux-6.18.28-x86_64-with-glibc2.36",
+  "numpy": "1.24.2",
+  "scipy": "1.10.1",
+  "seed": 20261229,
+  "quick": false,
+  "elapsed_seconds": 63.7,
+  "definitions": {
+   "reported_gap": "engine result['duality_gap'] = max(0, upper_value - lower_value), binary64",
+   "certified_gap": "exact rational upper-lower of the returned policies after exact renormalisation",
+   "invalid": "printed [lower_value, upper_value] disjoint from the independent value bracket",
+   "understated": "certified_gap > Fraction(reported_gap)",
+   "false_zero": "reported_gap == 0.0 while certified_gap > 0"
+  }
+ },
+ "summary": {
+  "exact_small": {
+   "games": 234,
+   "reported_invalid_proven": 12,
+   "reported_invalid_rate": 0.0513,
+   "violation_floor_max": 0.00011813640594482422,
+   "reported_confirmed_contains_truth_bracket": 222,
+   "ambiguous_overlap_only": 0,
+   "reported_gap_zero": 0,
+   "false_zero_gap": 0,
+   "gap_understated": 122,
+   "gap_understated_rate": 0.5214,
+   "gap_ratio_median": 1.0,
+   "gap_ratio_p95": 1.0001,
+   "gap_ratio_max": 3.4351,
+   "gap_understated_max_abs": 0.00011814848581949869,
+   "median_reported_gap": 0.002599179744720459,
+   "median_certified_gap": 0.0025992063492063493,
+   "max_abs_norm_dev_p": 1.1934897514720433e-13,
+   "max_abs_norm_dev_q": 3.225155873701896e-15,
+   "exact_value_fallbacks": 4
+  },
+  "uniform_random": {
+   "games": 120,
+   "reported_invalid_proven": 0,
+   "reported_invalid_rate": 0.0,
+   "violation_floor_max": 0.0,
+   "reported_confirmed_contains_truth_bracket": 120,
+   "ambiguous_overlap_only": 0,
+   "reported_gap_zero": 0,
+   "false_zero_gap": 0,
+   "gap_understated": 57,
+   "gap_understated_rate": 0.475,
+   "gap_ratio_median": 1.0,
+   "gap_ratio_p95": 1.0,
+   "gap_ratio_max": 1.0,
+   "gap_understated_max_abs": 4.829470157119431e-15,
+   "median_reported_gap": 0.23507192340834415,
+   "median_certified_gap": 0.2350719234083441,
+   "max_abs_norm_dev_p": 5.902346482660609e-14,
+   "max_abs_norm_dev_q": 5.993137572584545e-15,
+   "truth_bracket_width_median": 1.3765041311652858e-15,
+   "truth_bracket_width_max": 9.634416437860768e-15,
+   "truth_bracket_vs_gap_median_ratio": 4.299307232493289e-15
+  },
+  "offset": {
+   "games": 480,
+   "reported_invalid_proven": 1,
+   "reported_invalid_rate": 0.0021,
+   "violation_floor_max": 2.9802322387695312e-08,
+   "reported_confirmed_contains_truth_bracket": 479,
+   "ambiguous_overlap_only": 0,
+   "reported_gap_zero": 0,
+   "false_zero_gap": 0,
+   "gap_understated": 244,
+   "gap_understated_rate": 0.5083,
+   "gap_ratio_median": 1.0,
+   "gap_ratio_p95": 1.0,
+   "gap_ratio_max": 1.0002,
+   "gap_understated_max_abs": 2.5776437637681227e-06,
+   "median_reported_gap": 0.13824160213084724,
+   "median_certified_gap": 0.13824162262995177,
+   "max_abs_norm_dev_p": 9.672818102046676e-15,
+   "max_abs_norm_dev_q": 1.8670036287912924e-13,
+   "truth_bracket_width_median": 5.551115123125783e-16,
+   "truth_bracket_width_max": 5.428990590417021e-15,
+   "truth_bracket_vs_gap_median_ratio": 2.0437368491083546e-15
+  },
+  "mixed_magnitude": {
+   "games": 300,
+   "reported_invalid_proven": 0,
+   "reported_invalid_rate": 0.0,
+   "violation_floor_max": 0.0,
+   "reported_confirmed_contains_truth_bracket": 284,
+   "ambiguous_overlap_only": 16,
+   "reported_gap_zero": 0,
+   "false_zero_gap": 0,
+   "gap_understated": 153,
+   "gap_understated_rate": 0.51,
+   "gap_ratio_median": 1.0,
+   "gap_ratio_p95": 1.0,
+   "gap_ratio_max": 1.0,
+   "gap_understated_max_abs": 1.5788828022778034e-07,
+   "median_reported_gap": 203224.83435398812,
+   "median_certified_gap": 203224.8343539881,
+   "max_abs_norm_dev_p": 1.0863981223419202e-13,
+   "max_abs_norm_dev_q": 5.254939211096592e-14,
+   "truth_bracket_width_median": 5.87357368260208e-06,
+   "truth_bracket_width_max": 20.964105975498654,
+   "truth_bracket_vs_gap_median_ratio": 1.195754581012663e-10
+  },
+  "scale": {
+   "games": 300,
+   "reported_invalid_proven": 0,
+   "reported_invalid_rate": 0.0,
+   "violation_floor_max": 0.0,
+   "reported_confirmed_contains_truth_bracket": 300,
+   "ambiguous_overlap_only": 0,
+   "reported_gap_zero": 0,
+   "false_zero_gap": 0,
+   "gap_understated": 134,
+   "gap_understated_rate": 0.4467,
+   "gap_ratio_median": 1.0,
+   "gap_ratio_p95": 1.0,
+   "gap_ratio_max": 1.0,
+   "gap_understated_max_abs": 3.752180782612413e-05,
+   "median_reported_gap": 12080.24346358273,
+   "median_certified_gap": 12080.243463582632,
+   "max_abs_norm_dev_p": 1.8742973617374634e-13,
+   "max_abs_norm_dev_q": 1.2836181228180477e-14,
+   "truth_bracket_width_median": 2.7727539680663634e-11,
+   "truth_bracket_width_max": 3.956791092848402e-07,
+   "truth_bracket_vs_gap_median_ratio": 2.157685295152252e-15
+  }
+ },
+ "stopping": {
+  "games": 60,
+  "by_eps": {
+   "0.1": {
+    "reported_stop": 40,
+    "premature": 0,
+    "premature_never_certified": 0,
+    "aligned": 40,
+    "conservative": 0,
+    "no_reported_stop": 20,
+    "reported_stop_invalid": 0,
+    "ratio_median": null,
+    "ratio_max": null
+   },
+   "0.05": {
+    "reported_stop": 7,
+    "premature": 0,
+    "premature_never_certified": 0,
+    "aligned": 7,
+    "conservative": 0,
+    "no_reported_stop": 53,
+    "reported_stop_invalid": 0,
+    "ratio_median": null,
+    "ratio_max": null
+   },
+   "0.01": {
+    "reported_stop": 0,
+    "premature": 0,
+    "premature_never_certified": 0,
+    "aligned": 0,
+    "conservative": 0,
+    "no_reported_stop": 60,
+    "reported_stop_invalid": 0,
+    "ratio_median": null,
+    "ratio_max": null
+   },
+   "0.005": {
+    "reported_stop": 0,
+    "premature": 0,
+    "premature_never_certified": 0,
+    "aligned": 0,
+    "conservative": 0,
+    "no_reported_stop": 60,
+    "reported_stop_invalid": 0,
+    "ratio_median": null,
+    "ratio_max": null
+   }
+  },
+  "trace_examples": [
+   {
+    "payoffs": [
+     [
+      -1,
+      8,
+      -7,
+      -6,
+      -4
+     ],
+     [
+      -1,
+      -8,
+      9,
+      -1,
+      -3
+     ],
+     [
+      10,
+      0,
+      -7,
+      10,
+      4
+     ],
+     [
+      -5,
+      10,
+      2,
+      5,
+      -9
+     ],
+     [
+      10,
+      -5,
+      2,
+      2,
+      1
+     ]
+    ],
+    "steps": [
+     25,
+     50,
+     100,
+     200,
+     500,
+     1000,
+     2000,
+     5000,
+     10000
+    ],
+    "g_rep": [
+     2.36370387464659,
+     1.9663006115202208,
+     1.1440366936538053,
+     0.9420695050314121,
+     0.5830062859108404,
+     0.321046109568067,
+     0.2362724484341796,
+     0.13448078679714237,
+     0.0906554929757738
+    ],
+    "g_cert": [
+     2.36370387464659,
+     1.966300611520221,
+     1.1440366936538051,
+     0.9420695050314123,
+     0.5830062859108407,
+     0.32104610956806684,
+     0.23627244843418005,
+     0.13448078679714362,
+     0.09065549297577388
+    ],
+    "invalid": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "payoffs": [
+     [
+      990000003,
+      989999992,
+      989999998,
+      990000003,
+      990000001,
+      990000005
+     ],
+     [
+      989999994,
+      990000010,
+      989999992,
+      989999996,
+      990000001,
+      990000008
+     ],
+     [
+      989999994,
+      990000001,
+      989999997,
+      990000009,
+      989999999,
+      989999992
+     ],
+     [
+      990000007,
+      990000008,
+      989999999,
+      989999990,
+      989999999,
+      990000006
+     ]
+    ],
+    "steps": [
+     25,
+     50,
+     100,
+     200,
+     500,
+     1000,
+     2000,
+     5000,
+     10000
+    ],
+    "g_rep": [
+     1.6631587743759155,
+     1.1722897291183472,
+     0.6220263242721558,
+     0.3787142038345337,
+     0.194158673286438,
+     0.14852643013000488,
+     0.10592103004455566,
+     0.06811940670013428,
+     0.0464017391204834
+    ],
+    "g_cert": [
+     1.6631587735384001,
+     1.1722897040835314,
+     0.6220261618937312,
+     0.37871419074014884,
+     0.19415881245992608,
+     0.14852672111367352,
+     0.10592027193647857,
+     0.06811814831318444,
+     0.04639783466313352
+    ],
+    "invalid": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "payoffs": [
+     [
+      -1,
+      -5,
+      0,
+      9,
+      -1,
+      -3
+     ],
+     [
+      10,
+      -9,
+      -2,
+      -3,
+      -4,
+      -4
+     ],
+     [
+      10,
+      -7,
+      1,
+      9,
+      -4,
+      5
+     ],
+     [
+      4,
+      -2,
+      -4,
+      -4,
+      -10,
+      8
+     ]
+    ],
+    "steps": [
+     25,
+     50,
+     100,
+     200,
+     500,
+     1000,
+     2000,
+     5000,
+     10000
+    ],
+    "g_rep": [
+     1.0389528099604703,
+     0.7551159142397248,
+     0.4188237226913456,
+     0.3121174639710085,
+     0.19536784845391475,
+     0.13046351591932703,
+     0.08431926521859268,
+     0.054558601174920174,
+     0.03678478561831566
+    ],
+    "g_cert": [
+     1.0389528099604697,
+     0.7551159142397251,
+     0.4188237226913459,
+     0.31211746397100815,
+     0.1953678484539135,
+     0.13046351591932653,
+     0.08431926521859583,
+     0.054558601174916725,
+     0.03678478561831378
+    ],
+    "invalid": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   }
+  ]
+ },
+ "examples_exact_small": [
+  {
+   "payoffs": [
+    [
+     999999,
+     1000000
+    ],
+    [
+     999999,
+     1000001
+    ]
+   ],
+   "steps": 1000,
+   "reported_lower": 999999.0000000001,
+   "reported_upper": 999999.001,
+   "reported_gap": 0.0009999999310821295,
+   "exact_value": "999999",
+   "certified_lower": "999999",
+   "certified_upper": "2305840705676527874519615/2305843009213694079",
+   "exact_gap": "2305843009213694/2305843009213694079",
+   "violation_floor": 1.1641532182693481e-10
+  },
+  {
+   "payoffs": [
+    [
+     989999999,
+     990000000
+    ],
+    [
+     989999999,
+     990000001
+    ]
+   ],
+   "steps": 1000,
+   "reported_lower": 989999999.0000001,
+   "reported_upper": 989999999.001,
+   "reported_gap": 0.0009999275207519531,
+   "exact_value": "989999999",
+   "certified_lower": "989999999",
+   "certified_upper": "2282784576818019972005519615/2305843009213694079",
+   "exact_gap": "2305843009213694/2305843009213694079",
+   "violation_floor": 1.1920928955078125e-07
+  },
+  {
+   "payoffs": [
+    [
+     -1,
+     2,
+     -2
+    ],
+    [
+     2,
+     -1,
+     -2
+    ],
+    [
+     2,
+     -1,
+     -2
+    ]
+   ],
+   "steps": 100,
+   "reported_lower": -1.9999999999999976,
+   "reported_upper": -1.9833333333333332,
+   "reported_gap": 0.016666666666664387,
+   "exact_value": "-2",
+   "certified_lower": "-2",
+   "certified_upper": "-2286627650803579737/1152921504606846926",
+   "exact_gap": "19215358410114115/1152921504606846926",
+   "violation_floor": 2.4424906541753444e-15
+  },
+  {
+   "payoffs": [
+    [
+     -1,
+     2,
+     -2
+    ],
+    [
+     2,
+     -1,
+     -2
+    ],
+    [
+     2,
+     -1,
+     -2
+    ]
+   ],
+   "steps": 1000,
+   "reported_lower": -1.999999999999991,
+   "reported_upper": -1.9983333333333333,
+   "reported_gap": 0.0016666666666576013,
+   "exact_value": "-2",
+   "certified_lower": "-2",
+   "certified_upper": "-36862743573962919259/18446744073709550922",
+   "exact_gap": "30744573456182585/18446744073709550922",
+   "violation_floor": 9.103828801926284e-15
+  },
+  {
+   "payoffs": [
+    [
+     999999,
+     1000002,
+     999998
+    ],
+    [
+     1000002,
+     999999,
+     999998
+    ],
+    [
+     1000002,
+     999999,
+     999998
+    ]
+   ],
+   "steps": 10000,
+   "reported_lower": 999998.0000001193,
+   "reported_upper": 999998.0001666665,
+   "reported_gap": 0.00016654713544994593,
+   "exact_value": "999998",
+   "certified_lower": "999998",
+   "certified_upper": "147573657466366877038150813/147573952589676397626",
+   "exact_gap": "24595658764946065/147573952589676397626",
+   "violation_floor": 1.1932570487260818e-07
+  },
+  {
+   "payoffs": [
+    [
+     989999999,
+     990000002,
+     989999998
+    ],
+    [
+     990000002,
+     989999999,
+     989999998
+    ],
+    [
+     990000002,
+     989999999,
+     989999998
+    ]
+   ],
+   "steps": 10000,
+   "reported_lower": 989999998.0001181,
+   "reported_upper": 989999998.0001667,
+   "reported_gap": 4.851818084716797e-05,
+   "exact_value": "989999998",
+   "certified_lower": "989999998",
+   "certified_upper": "146098212768656324129152150813/147573952589676397626",
+   "exact_gap": "24595658764946065/147573952589676397626",
+   "violation_floor": 0.00011813640594482422
+  },
+  {
+   "payoffs": [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     -1,
+     -1,
+     0
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "steps": 10000,
+   "reported_lower": 0.999845,
+   "reported_upper": 0.9999999999999999,
+   "reported_gap": 0.00015499999999990521,
+   "exact_value": "1",
+   "certified_lower": "147551078627025010147/147573952589676409989",
+   "certified_upper": "1",
+   "exact_gap": "22873962651399842/147573952589676409989",
+   "violation_floor": 1.1102230246251565e-16
+  },
+  {
+   "payoffs": [
+    [
+     1000000,
+     1000002,
+     1000001
+    ],
+    [
+     999999,
+     999999,
+     1000000
+    ],
+    [
+     1000001,
+     1000001,
+     1000001
+    ]
+   ],
+   "steps": 1000,
+   "reported_lower": 1000000.99845,
+   "reported_upper": 1000000.9999999999,
+   "reported_gap": 0.0015499999281018972,
+   "exact_value": "1000001",
+   "certified_lower": "18446762491861170896531867/18446744073709550505",
+   "certified_upper": "1000001",
+   "exact_gap": "28592453318018638/18446744073709550505",
+   "violation_floor": 1.1641532182693481e-10
+  },
+  {
+   "payoffs": [
+    [
+     1000000,
+     1000002,
+     1000001
+    ],
+    [
+     999999,
+     999999,
+     1000000
+    ],
+    [
+     1000001,
+     1000001,
+     1000001
+    ]
+   ],
+   "steps": 10000,
+   "reported_lower": 1000000.999845,
+   "reported_upper": 1000000.9999999999,
+   "reported_gap": 0.00015499989967793226,
+   "exact_value": "1000001",
+   "certified_lower": "147574100140755037422995491/147573952589676410401",
+   "certified_upper": "1000001",
+   "exact_gap": "22873962654414910/147573952589676410401",
+   "violation_floor": 1.1641532182693481e-10
+  },
+  {
+   "payoffs": [
+    [
+     990000000,
+     990000002,
+     990000001
+    ],
+    [
+     989999999,
+     989999999,
+     990000000
+    ],
+    [
+     990000001,
+     990000001,
+     990000001
+    ]
+   ],
+   "steps": 1000,
+   "reported_lower": 990000000.99845,
+   "reported_upper": 990000000.9999999,
+   "reported_gap": 0.001549839973449707,
+   "exact_value": "990000001",
+   "certified_lower": "18262276651390607162469477083/18446744073709551053",
+   "certified_upper": "990000001",
+   "exact_gap": "28592453710073970/18446744073709551053",
+   "violation_floor": 1.1920928955078125e-07
+  },
+  {
+   "payoffs": [
+    [
+     990000000,
+     990000002,
+     990000001
+    ],
+    [
+     989999999,
+     989999999,
+     990000000
+    ],
+    [
+     990000001,
+     990000001,
+     990000001
+    ]
+   ],
+   "steps": 10000,
+   "reported_lower": 990000000.999845,
+   "reported_upper": 990000000.9999999,
+   "reported_gap": 0.00015485286712646484,
+   "exact_value": "990000001",
+   "certified_lower": "48699404403776910074719452193/49191317529892138585",
+   "certified_upper": "990000001",
+   "exact_gap": "7624654322686392/49191317529892138585",
+   "violation_floor": 1.1920928955078125e-07
+  },
+  {
+   "payoffs": [
+    [
+     1000000,
+     1000001,
+     999998,
+     1000002
+    ],
+    [
+     999998,
+     1000002,
+     999998,
+     999998
+    ]
+   ],
+   "steps": 10000,
+   "reported_lower": 999998.0000000001,
+   "reported_upper": 999998.0002805555,
+   "reported_gap": 0.0002805553376674652,
+   "exact_value": "999998",
+   "certified_lower": "999998",
+   "certified_upper": "295147314966347849539004295/295147905179352823736",
+   "exact_gap": "82805384508651767/295147905179352823736",
+   "violation_floor": 1.1641532182693481e-10
+  }
+ ]
+}
